@@ -1,7 +1,6 @@
-#  Our Amazing Team
+# Our Amazing Team
 
 ## Team Members
-- **Kalvian**: Full-stack developer who loves Node.js and backend architecture.
+- **Kalvian**: Senior full-stack developer specializing in Node.js, Python, and cloud architecture. Passionate about clean code and scalability.
 
----
-*Last updated: 12-08-2025*
+*Last updated: [August 12, 2025]*
